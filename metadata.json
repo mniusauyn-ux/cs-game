@@ -1,0 +1,6 @@
+{
+  "name": "별빛24시 편의점: 심야 진상 판독기",
+  "description": "심야 편의점 카운터에서 손님의 서류와 외모 속 모순을 찾아 승인·거절하고 시급을 올리는 단일 index.html 웹 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
